@@ -30,6 +30,16 @@ namespace ReindeerManager.ViewModels
 
         }
 
+        private string _newItem;
+        public string NewItem
+        {
+            get { return _newItem; }
+            set
+            {
+                _newItem = value;
+                OnPropertyChanged(nameof(NewItem));
+            }
+        }
 
     }
 }
